@@ -1,0 +1,8 @@
+{
+  "name": "specter-estafas",
+  "version": "0.1.0",
+  "description": "Revisa mensajes sospechosos de WhatsApp y SMS: qué señales tienen, qué verificar y por qué canal.",
+  "author": { "name": "Specter Control" },
+  "license": "MIT",
+  "keywords": ["estafas", "fraude", "smishing", "whatsapp", "sms", "español"]
+}

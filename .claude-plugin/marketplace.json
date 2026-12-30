@@ -1,0 +1,12 @@
+{
+  "name": "specter-estafas",
+  "description": "Skill para revisar mensajes sospechosos de WhatsApp y SMS.",
+  "owner": { "name": "Specter Control" },
+  "plugins": [
+    {
+      "name": "specter-estafas",
+      "source": "./",
+      "description": "Revisa mensajes sospechosos de WhatsApp y SMS: qué señales tienen, qué verificar y por qué canal."
+    }
+  ]
+}

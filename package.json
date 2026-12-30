@@ -1,0 +1,11 @@
+{
+  "name": "specter-estafas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skill de Claude que ayuda a revisar mensajes sospechosos de WhatsApp y SMS, con 200 mensajes ficticios y un medidor. Por Specter Control.",
+  "type": "module",
+  "bin": { "specter-estafas": "specter-estafas.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "license": "MIT"
+}
